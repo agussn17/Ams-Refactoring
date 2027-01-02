@@ -42,7 +42,7 @@ export const AuditLogDetailModal: React.FC<AuditLogDetailModalProps> = ({
           onClick={() => onClose()}
         >
           <div
-            ref={detailDialogRef}
+            ref={dialogRef}
             role="dialog"
             aria-modal="true"
             aria-labelledby="audit-detail-title"
