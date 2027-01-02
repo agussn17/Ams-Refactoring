@@ -35,8 +35,6 @@ export const AuditLogDetailModal: React.FC<AuditLogDetailModalProps> = ({
   if (!selectedLog) return null;
 
   return (
-      {/* Detail JSON Comparison Modal */}
-      {(
         <div
           className="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4"
           onClick={() => onClose()}
@@ -67,7 +65,7 @@ export const AuditLogDetailModal: React.FC<AuditLogDetailModalProps> = ({
               </div>
               <button
                 type="button"
-                onClick={() => setSelectedLog(null)}
+                onClick={() => onClose()}
                 aria-label="Tutup modal detail audit"
                 className="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition-colors cursor-pointer"
               >
@@ -150,7 +148,7 @@ export const AuditLogDetailModal: React.FC<AuditLogDetailModalProps> = ({
             <div className="px-5 py-3 border-t border-slate-800 flex justify-end">
               <button
                 type="button"
-                onClick={() => setSelectedLog(null)}
+                onClick={() => onClose()}
                 className="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold transition-colors cursor-pointer"
               >
                 Tutup
@@ -158,6 +156,5 @@ export const AuditLogDetailModal: React.FC<AuditLogDetailModalProps> = ({
             </div>
           </div>
         </div>
-      )}
   );
 };
